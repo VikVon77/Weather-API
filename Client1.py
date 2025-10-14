@@ -9,7 +9,7 @@ from datetime import datetime
 SERVER_IP = "127.0.0.1"   # Server IP (change to remote server IP if needed)
 PORT = 5050               # Must match server port
 SHARED_KEY = "jwu2025"    # Shared authentication key (must match server)
-LOG_FILE = "client_log.txt"  # File where client logs will be stored
+LOG_FILE = "logs/client_log.txt"  # File where client logs will be stored
 
 # ---------------------------
 # Function to log events with timestamps
