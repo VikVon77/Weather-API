@@ -10,7 +10,7 @@ from datetime import datetime
 HOST = "0.0.0.0"          # Listen on all available network interfaces
 PORT = 5050               # Port number for incoming connections
 SHARED_KEY = "jwu2025"    # Simple shared authentication key for security
-LOG_FILE = "server_log.txt"  # File where server logs will be stored
+LOG_FILE = "logs/server_log.txt"  # File where server logs will be stored
 
 # ---------------------------
 # Function to log events with timestamps
